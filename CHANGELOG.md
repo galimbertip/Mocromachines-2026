@@ -2,6 +2,13 @@
 
 Schema `V.major.minor.patch`.
 
+## v1.8.0 — 1 dicembre 2026 (Gran Tour)
+
+- Nuova modalità Gran Tour ispirata a Out Run: 5 tappe a tempo da una stanza all'altra, un giro ciascuna. Due checkpoint per tappa danno secondi extra e il tempo avanzato passa alla tappa successiva; più si va avanti, meno tempo si guadagna.
+- Bivi a fine tappa (frecce ← → o pulsanti): 15 tappe in tutto e cinque finali diversi, con il record del tempo totale per ognuno.
+- Tappe notturne: buio, solo i fari illuminano la pista, sia dall'alto sia in 3D.
+- Autoradio: tre brani originali generati al volo con WebAudio; scelta nel menu, tasto M in gara.
+
 ## v1.7.0 — 19 novembre 2026 (motore 3D e visuali)
 
 - Nuovo motore 3D in WebGL2 scritto a mano, senza librerie esterne: la fisica resta identica, cambia solo la grafica.
