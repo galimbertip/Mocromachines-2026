@@ -2,6 +2,12 @@
 
 Schema `V.major.minor.patch`.
 
+## v1.9.0 — 29 dicembre 2026 (Grafica nuova)
+
+- Sei mezzi e circa trenta oggetti di casa ridisegnati, con volume e ombre morbide.
+- Oltre il bordo del tavolo ora si vede il pavimento; traguardo più leggibile.
+- Menu con copertina illustrata, disegni dei mezzi e delle piste, tasti più grandi sul telefono.
+
 ## v1.8.0 — 1 dicembre 2026 (Gran Tour)
 
 - Nuova modalità Gran Tour ispirata a Out Run: 5 tappe a tempo da una stanza all'altra, un giro ciascuna. Due checkpoint per tappa danno secondi extra e il tempo avanzato passa alla tappa successiva; più si va avanti, meno tempo si guadagna.
